@@ -1,0 +1,7 @@
+Copyright (c) lize@uniontech.com
+
+This weekly report generation package and its custom script logic are
+attributed to the above contact as the package owner/copyright holder.
+
+Included third-party dependencies remain under their own respective
+licenses and copyright terms.

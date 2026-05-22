@@ -1,0 +1,8 @@
+1. 交付目录中的 `.vendor` 是从当前 Windows Python 环境复制出来的依赖副本。
+2. 这份 `.vendor` 可用于当前 Windows 同类环境的直接运行。
+3. UOS / Linux 环境请优先使用 `requirements.txt` 重新安装依赖。
+4. 推荐在 UOS / Linux 中执行：
+   `pip3 install -r requirements.txt`
+5. 启动脚本：
+   - Windows: `run_weekly_report.bat`
+   - UOS / Linux: `run_weekly_report.sh`
